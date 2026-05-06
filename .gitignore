@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.swiftpm/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM and editor scratch files
+/.index-build/
+*.swp
+*.swo
